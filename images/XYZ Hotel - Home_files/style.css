@@ -1,0 +1,156 @@
+body{
+    background-color: rgb(240, 237, 237);
+}
+header{
+    background-color: rgb(212, 179, 102);
+    color: rgb(251, 251, 251);
+    
+    margin-bottom: 0px;
+    display: flex;
+    margin-left: -10px;
+    margin-right: -10px;
+    margin-top: -10px;
+    padding-bottom: 0;
+    padding-left: 30px;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+    
+}
+.title{
+    font-size: 60px;    
+    padding-bottom: 0;
+}
+nav{
+    margin-right: 50px;
+
+    
+}
+.nav{
+    text-decoration: none;
+    color: rgb(252, 252, 252);
+    font-size: 20px;
+    padding-left: 10px;
+    padding-right:10px;
+}
+
+/*---nav---*/
+a {
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+}
+
+a::before,
+a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #000000;
+  transition: all 0.5s;
+}
+
+a::before {
+  top: 0;
+  left: 0;
+}
+
+a::after {
+  bottom: 0;
+  right: 0;
+}
+
+a:hover::before {
+  width: 100%;
+  transition: width 0.25s ease-in-out;
+}
+
+a:hover::after {
+  width: 100%;
+  transition: width 0.25s ease-in-out 0.25s;
+}
+/*---*/
+.titletxt{
+    font-size: 20px;
+}
+.nextimg{
+    margin-left: 40px;
+    margin-top: 0;
+}
+.welcome{
+    font-size: 50px;
+    margin-bottom: 0;
+}
+.container{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.hotel1{
+    margin-top: 30px;
+    width: 800px;
+    margin-left: 40px;
+}
+.offer{
+    text-align: center;
+    font-size: 30px;
+    
+}
+.offerlist{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px 100px; 
+    list-style: circle;
+    
+    max-width: 500px;
+    margin: 0; 
+    list-style-position: inside; /* moves text closer to bullet */
+    padding-left: 0; /* removes extra left space */
+    
+}
+li{
+    font-size: 20px;
+}
+
+/*---imgbackground---*/
+.parallax {
+  margin-top: 40px;
+  margin-bottom: 40px;
+  height: 100vh; 
+  background-image:url("images/hotelroomreal.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.content {
+  color: white;
+  text-align: center;
+  background: rgba(0,0,0,0.4); /* optional overlay */
+  padding: 150px;
+}
+
+/*------*/
+.cus{
+    margin-left: -30px;
+}
+.lux{
+    margin-left: -150px;
+}
+
+footer{
+    background-color:rgb(212, 179, 102) ;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: -30px;
+    margin-left: -30px;
+    margin-right: -30px;
+}
+.offerr{
+    margin-top: 30px;
+}

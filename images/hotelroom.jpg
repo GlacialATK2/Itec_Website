@@ -1,0 +1,1083 @@
+<!doctype html>
+<!--[if lt IE 7 ]><html class="ie ie6 lang_en csslang_en " lang="en-US" prefix="og: http://ogp.me/ns#"><![endif]-->
+<!--[if IE 7 ]><html class="ie ie7 lang_en csslang_en " lang="en-US" prefix="og: http://ogp.me/ns#"><![endif]-->
+<!--[if IE 8 ]><html class="ie ie8 lang_en csslang_en " lang="en-US" prefix="og: http://ogp.me/ns#"><![endif]-->
+<!--[if (gte IE 9)|!(IE)]><!-->
+<html lang="en-US" prefix="og: http://ogp.me/ns#" class="lang_en csslang_en ">
+<!--<![endif]-->
+<head>
+	<meta charset="UTF-8">
+
+	  
+
+	<meta name="viewport" content="user-scalable=no, width=device-width, initial-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="msapplication-tap-highlight" content="no">
+	
+	<script>
+  var ajax_url = '/wp-admin/admin-ajax.php';
+  var _choose_language = 'Choose your language';
+  var _lang = 'en';
+  var _is_mobile = false;
+    var _hotel_name;
+    _hotel_name = 1;
+  </script>
+	        <!-- DEdge Macaron plugin output ( macaron-utils.min.js ) -->
+        <script no-loader type='text/javascript'>
+            var dedge_macaron_enabled = true;
+			!function(o){function _(n,e){return e.every(function(e){return-1!==n.indexOf(e)})}o.dedge_macaron_is_enabled=function(){return void 0!==o.dedge_macaron_enabled&&o.dedge_macaron_enabled},o.dedge_macaron_get_consent_categories=function(){if(!o.dedge_macaron_is_enabled())return["needed","prefs","stats","ads","unknown"];var e=function(e){e=("; "+document.cookie).split(`; ${e}=`);return 2===e.length?decodeURIComponent(e.pop().split(";").shift()):null}("_deCookiesConsent"),n=[];return n=!1!==e?JSON.parse(e):n},o.dedge_macaron_on_consent=function(e,n,d){d=d||function(){};function o(o,t,e,a){return function(e){var n;r||(o=Array.isArray(o)?o:[o],(n=dedge_macaron_get_consent_categories())&&n.length&&(_(n,o)||_(o,["any"]))?(r=!0,t(n,a,e)):d(n,a,e))}}var t,r=!1;document.addEventListener("_deCookiesConsentGivenVanilla",o(e,n,0,"consentgiven")),t=o(e,n,0,"docready"),/complete|loaded|interactive/.test(document.readyState)?t({detail:"DOMContentAlreadyLoaded"}):document.addEventListener("DOMContentLoaded",function(e){t(e)})},o.dedge_macaron_load_consent_dependent_sections=function(i){var s,e,n;"GIVEN"!==(i=i||"GIVEN")&&"DENIED"!==i||(s="[MacaronCDS("+i+")] ",e=function(){var r="data-macaron-consent-cat";"DENIED"===i&&(r="data-macaron-consent-denied-cat");var c=dedge_macaron_get_consent_categories(),e=jQuery('script[type="application/json"][data-macaron-aware="true"]['+r+"]");0<e.length&&e.each(function(e,n){var o=jQuery(this),t=o.attr(r),a=o.attr("id")||"unknown-"+i+"-"+e,e=(e=t.split(",")).map(function(e){return e.replace(/[^a-z]+/g,"")});if("GIVEN"===i?_(c,e):!_(c,e)){window.console&&console.log(s+"LOAD #"+a+" for "+t);try{var d=JSON.parse(o.text());o.after(d),o.remove()}catch(e){window.console&&console.log(s+"ERROR",e,o,t)}}else window.console&&console.log(s+"SKIP #"+a+". Required="+t+"; Current="+c.join(","))})},"undefined"==typeof jQuery?n=setInterval(function(){"undefined"!=typeof jQuery&&(clearInterval(n),e())},150):e())},o.dedge_macaron_on_consent("any",function(){o.dedge_macaron_load_consent_dependent_sections("GIVEN")}),o.dedge_macaron_on_consent("any",function(){o.dedge_macaron_load_consent_dependent_sections("DENIED")})}(window);        </script>
+        <style type="text/css">html, body { opacity:0;visibility:hidden; }</style>
+
+<!-- This site is optimized with the Yoast SEO plugin v9.1 - https://yoast.com/wordpress/plugins/seo/ -->
+<title>Luxury 5 Star Hotel Rooms in Dubai | Sofitel Dubai The Obelisk</title>
+<meta name="description" content="Explore our Luxury Rooms in Sofitel Dubai The Obelisk hotel connected to WAFI mall, offering a chic, art deco design with luxury amenities. Official site."/>
+<link rel="canonical" href="https://www.sofitel-dubai-theobelisk.com/hotel-rooms-suites/luxury-room/" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Luxury 5 Star Hotel Rooms in Dubai | Sofitel Dubai The Obelisk" />
+<meta property="og:description" content="Explore our Luxury Rooms in Sofitel Dubai The Obelisk hotel connected to WAFI mall, offering a chic, art deco design with luxury amenities. Official site." />
+<meta property="og:url" content="https://www.sofitel-dubai-theobelisk.com/hotel-rooms-suites/luxury-room/" />
+<meta property="og:site_name" content="Sofitel Dubai The Obelisk" />
+<meta property="og:image" content="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2021/08/11060441/deluxe_harbour_web.jpg" />
+<meta property="og:image:secure_url" content="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2021/08/11060441/deluxe_harbour_web.jpg" />
+<meta property="og:image:width" content="1500" />
+<meta property="og:image:height" content="1000" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:description" content="Explore our Luxury Rooms in Sofitel Dubai The Obelisk hotel connected to WAFI mall, offering a chic, art deco design with luxury amenities. Official site." />
+<meta name="twitter:title" content="Luxury 5 Star Hotel Rooms in Dubai | Sofitel Dubai The Obelisk" />
+<meta name="twitter:image" content="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2021/08/11060441/deluxe_harbour_web.jpg" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='//cdn.jsdelivr.net' />
+<link rel='dns-prefetch' href='//s.w.org' />
+<link rel='stylesheet' id='dedge-popup-css'  href='https://www.sofitel-dubai-theobelisk.com/wp-content/plugins/dedge-popup/assets/tobii.min.css?-alpha' type='text/css' media='all' />
+<link rel='stylesheet' id='dedge-popup-css-css'  href='https://www.sofitel-dubai-theobelisk.com/wp-content/plugins/dedge-popup/assets/popup.css?' type='text/css' media='all' />
+<link rel='https://api.w.org/' href='https://www.sofitel-dubai-theobelisk.com/wp-json/' />
+<link rel='shortlink' href='https://www.sofitel-dubai-theobelisk.com/?p=15' />
+<link rel="alternate" type="application/json+oembed" href="https://www.sofitel-dubai-theobelisk.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.sofitel-dubai-theobelisk.com%2Fhotel-rooms-suites%2Fluxury-room%2F" />
+<link rel="alternate" type="text/xml+oembed" href="https://www.sofitel-dubai-theobelisk.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.sofitel-dubai-theobelisk.com%2Fhotel-rooms-suites%2Fluxury-room%2F&#038;format=xml" />
+<script no-loader>var accor_gmaps_jsapi_signed_url = "https:\/\/maps.googleapis.com\/maps\/api\/js?v=3&libraries=places&key=AIzaSyBJuG1E1gSCqx-pEFtOn0UFFYg4s11Zrwo"</script><meta name="accor_post_id" content="15" />    <script>var _accor_ALL_status = true;</script>
+        <script no-loader>var _accor_booking_measurement_start = new Date(); </script>
+                <script type="application/ld+json">{
+  "@context": "http://schema.org"
+  ,"@type": ["HotelRoom"]
+  ,"name": "Luxury Room"
+  ,"url": "https://www.sofitel-dubai-theobelisk.com/hotel-rooms-suites/luxury-room/"
+  ,"image": "https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2021/08/11060441/deluxe_harbour_web.jpg"
+  ,"description": "Featuring everything a well-versed traveler expects in Dubai hotels, the Luxury Rooms in Sofitel Dubai The Obelisk offer 55 – 61 square meters (592 – 657 square feet) of chic, art deco design. Guests staying in these 5 star rooms can enjoy a king-size Sofitel MyBed™, working area, shower, and bathtub complemented by Balmain bath amenities. Luxury Rooms can accommodate up to 2 adults and 1 child (up to 4 years)."
+  ,"petsAllowed": "False"
+  ,"smokingAllowed": "http://schema.org/False"
+  ,"bed": {
+    "@type" : "BedDetails" 
+    ,"numberOfBeds" : 1 
+  }
+  ,"occupancy": {
+    "@type" : "QuantitativeValue"
+    ,"maxValue" : "3"
+  }
+  ,"amenityFeature": [
+    {"@type" : "LocationFeatureSpecification", "value": "True", "name": "Sofitel MyBed™"},
+    {"@type" : "LocationFeatureSpecification", "value": "True", "name": "Working Area"}, 
+    {"@type" : "LocationFeatureSpecification", "value": "True", "name": "Shower and Bathtub"}, 
+    {"@type" : "LocationFeatureSpecification", "value": "True", "name": "Balmain Bath Amenities"}, 
+    {"@type" : "LocationFeatureSpecification", "value": "True", "name": "Complimentary Wi-Fi"}, 
+    {"@type" : "LocationFeatureSpecification", "value": "True", "name": "55’’ TV"},
+    {"@type" : "LocationFeatureSpecification", "value": "True", "name": "Geneva Bluetooth Sound System"},
+    {"@type" : "LocationFeatureSpecification", "value": "True", "name": "Nespresso Coffee"}
+    ]};
+}
+}
+</script>
+</script>
+            <meta name="facebook-domain-verification" content="vphwfyhau2dpyf9tubht6otqh6hacp" />
+    <!-- Facebook Pixel Code NEW-->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+            n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+            if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+            n.queue=[];t=b.createElement(e);t.async=!0;
+            t.src=v;s=b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t,s)}(window,document,'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '310855000476934');
+        fbq('track', 'PageView');
+    </script>
+    <noscript>
+        <img height="1" width="1"
+             src="https://www.facebook.com/tr?id=310855000476934&ev=PageView&noscript=1"/>
+    </noscript>
+    <!-- End Facebook Pixel Code -->
+
+	<link rel="apple-touch-icon" sizes="57x57" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/apple-touch-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/apple-touch-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/apple-touch-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/apple-touch-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/apple-touch-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/apple-touch-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/apple-touch-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/apple-touch-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/apple-touch-icon-180x180.png">
+<link rel="icon" type="image/png" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/favicon-194x194.png" sizes="194x194">
+<link rel="icon" type="image/png" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/png" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/android-chrome-192x192.png" sizes="192x192">
+<link rel="icon" type="image/png" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/favicon-16x16.png" sizes="16x16">
+<link rel="manifest" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/manifest.json">
+<link rel="mask-icon" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/safari-pinned-tab.svg" color="#5bbad5">
+<link rel="shortcut icon" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/favicon.ico">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/mstile-144x144.png">
+<meta name="msapplication-config" content="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/favicon/browserconfig.xml">
+<meta name="theme-color" content="#ffffff">
+
+	
+</head>
+<body class="page-template page-template-template-room page-template-template-room-php page page-id-15 page-child parent-pageid-7">
+<script src='https://www.thehotelsnetwork.com/js/hotel_price_widget.js?hotel_id=1720052&property_id=1029193&account_key=934821D15B923CEB61EF5D7546D86658&#39' async></script>
+<div id="container">
+	<div id="wrapper">
+
+	<div id="seobar">
+      <div>Sofitel Dubai The Obelisk - Luxury hotel - Luxury Room</div>
+  </div>
+
+	<header id="header">
+		<div id="hotel">
+
+			<div id="logo">
+	<a data-xiti="transverse::logo" href="https://www.sofitel-dubai-theobelisk.com/">
+		<span class="big_logo">
+			<img style="max-width: 190px; height: auto; width: auto;" alt="Sofitel Dubai The Obelisk"
+				src="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/09/03143735/Sofitel-Dubai-The-Obelisk-Hotel-Logo-White.png" />
+		</span>
+		<span class="small_logo">
+			<img width="35" height="18" alt="Sofitel Dubai The Obelisk"
+				src="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/hr.png" />
+			<img height="40" alt="Sofitel Dubai The Obelisk" src="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/Sofitel-dubai-wafi/images/sticky_logo.png" />
+		</span>
+	</a>
+</div>
+			<nav class="menu-main__nav">
+		<ul class="menu-main__nav with_submenu">
+					<li class="menu-main__li set active">
+                    <a class="menu-main__a"
+                       data-xiti-clic="N" data-xiti="transverse::navigation::[Hotel Rooms and Suites]"
+                       href="https://www.sofitel-dubai-theobelisk.com/hotel-rooms-suites/">
+                        Hotel Rooms &amp; Suites                    </a>
+                    				</li>
+								<li class="menu-main__li set ">
+                    <a class="menu-main__a"
+                       data-xiti-clic="N" data-xiti="transverse::navigation::[Sustainability]"
+                       href="https://www.sofitel-dubai-theobelisk.com/sustainability/">
+                        Sustainability                    </a>
+                    				</li>
+								<li class="menu-main__li set ">
+                    <a class="menu-main__a"
+                       data-xiti-clic="N" data-xiti="transverse::navigation::[Special Offers]"
+                       href="https://www.sofitel-dubai-theobelisk.com/special-offers/">
+                        Special Offers                    </a>
+                    				</li>
+								<li class="menu-main__li set ">
+                    <a class="menu-main__a"
+                       data-xiti-clic="N" data-xiti="transverse::navigation::[Restaurants and Bars]"
+                       href="https://www.sofitel-dubai-theobelisk.com/restaurants-bars/">
+                        Restaurants &amp; Bars                    </a>
+                    				</li>
+								<li class="menu-main__li set ">
+                    <a class="menu-main__a"
+                       data-xiti-clic="N" data-xiti="transverse::navigation::[Spa and Wellness]"
+                       href="https://www.sofitel-dubai-theobelisk.com/wellness/">
+                        Spa &amp; Wellness                    </a>
+                    				</li>
+								<li class="menu-main__li set ">
+                    <a class="menu-main__a"
+                       data-xiti-clic="N" data-xiti="transverse::navigation::[Residences]"
+                       href="https://www.sofitel-dubai-theobelisk.com/residences/">
+                        Residences                    </a>
+                    				</li>
+						<li class="menu-main__li menu-main__li--hamburger set hamburger"><a href="javascript:void(0);"><span></span></a></li>
+	</ul>
+	</nav>
+			<div id="extended_menu" class="menu-ext__nav">
+
+	
+	<ul class="menu-ext__li set">
+        <img id="sidebar_logo" height="65" alt="" src="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/Sofitel-dubai-wafi/images/sticky_logo.png" />
+        <li class="menu-ext__a homelink"><a href="https://www.sofitel-dubai-theobelisk.com/">Home</a></li>
+						<li class="menu-ext__li set ">
+					<a class="menu-ext__a" data-xiti-clic="N"
+						href="https://www.sofitel-dubai-theobelisk.com/hotel-factsheet/"
+						data-xiti="transverse::navigation::[Hotel Factsheet]">
+						Hotel Factsheet					</a>
+									</li>
+								<li class="menu-ext__li set ">
+					<a class="menu-ext__a" data-xiti-clic="N"
+						href="https://www.sofitel-dubai-theobelisk.com/concierge-newsletter/"
+						data-xiti="transverse::navigation::[Concierge Newsletter]">
+						Concierge Newsletter					</a>
+									</li>
+								<li class="menu-ext__li set ">
+					<a class="menu-ext__a" data-xiti-clic="N"
+						href="https://www.sofitel-dubai-theobelisk.com/meetings-events/"
+						data-xiti="transverse::navigation::[Meetings and Events]">
+						Meetings & Events					</a>
+									</li>
+								<li class="menu-ext__li set ">
+					<a class="menu-ext__a" data-xiti-clic="N"
+						href="https://www.sofitel-dubai-theobelisk.com/facilities-services/"
+						data-xiti="transverse::navigation::[Facilities and Services]">
+						Facilities &amp; Services					</a>
+									</li>
+								<li class="menu-ext__li set ">
+					<a class="menu-ext__a" data-xiti-clic="N"
+						href="https://www.sofitel-dubai-theobelisk.com/blog/"
+						data-xiti="transverse::navigation::[The Obelisk Insider]">
+						The Obelisk Insider					</a>
+									</li>
+								<li class="menu-ext__li set ">
+					<a class="menu-ext__a" data-xiti-clic="N"
+						href="https://www.sofitel-dubai-theobelisk.com/press-room/"
+						data-xiti="transverse::navigation::[Press Room]">
+						Press Room					</a>
+									</li>
+								<li class="menu-ext__li set ">
+					<a class="menu-ext__a" data-xiti-clic="N"
+						href="https://www.sofitel-dubai-theobelisk.com/gallery/"
+						data-xiti="transverse::navigation::[Gallery]">
+						Gallery					</a>
+									</li>
+				                    <li class="menu-ext__a boutiquelink"><a href="https://sofitelboutique.com/?utm_source=sofitel-site&utm_medium=property&utm_term=organic&utm_content=evergreen&utm_campaign=evergreen" target="_blank">Sofitel Boutique</a></li>
+        	</ul>
+	
+	<div class="menu-ext__info">
+	<div class="menu-ext__info-address address">
+		Wafi City - Sheikh Rashid Road - Umm Hurair 2<br>
+		P.O. Box 30904,		Dubai	</div>
+	<div class="menu-ext__info-contact contact">
+		<strong>Tel:</strong>
+		<span class="ltr">+971 4 3249999</span><br>
+        
+					<strong>Email:</strong>
+			<span class="ltr emails">
+				<a class="mailto" href="mailto:DubaiTheObelisk@Sofitel.com">DubaiTheObelisk@Sofitel.com</a>			</span>
+				</div>
+</div>
+	<div id="lang">
+	<a href="javascript:void(0);"><span>English</span></a>
+	<ul class="languages"><li class="icl-en"><a href="https://www.sofitel-dubai-theobelisk.com/hotel-rooms-suites/luxury-room/" class="lang_sel_sel">English</a></li><li class="select">See this hotel on all.accor.com or brand website in other languages : <select><option>Select your language</option><option value="fr" data-url="https://sofitel.accor.com/fr/hotels/B197.html">Français</option><option value="de" data-url="https://sofitel.accor.com/de/hotels/B197.html">Deutsch</option><option value="es" data-url="https://sofitel.accor.com/es/hotels/B197.html">Español</option><option value="it" data-url="https://sofitel.accor.com/it/hotels/B197.html">Italiano</option><option value="pt-br" data-url="https://sofitel.accor.com/pt-br/hotels/B197.html">Português (Brazil)</option><option value="id" data-url="https://all.accor.com/hotel/B197/index.id.shtml">Indonesia</option><option value="ja" data-url="https://all.accor.com/hotel/B197/index.ja.shtml">日本語</option><option value="pl" data-url="https://all.accor.com/hotel/B197/index.pl.shtml">Polski</option><option value="ru" data-url="https://all.accor.com/hotel/B197/index.ru.shtml">Русский</option><option value="zh-hans" data-url="https://sofitel.accor.com/zh/hotels/B197.html">简体中文</option><option value="pt" data-url="https://all.accor.com/hotel/B197/index.pt.shtml">Português</option><option value="nl" data-url="https://all.accor.com/hotel/B197/index.nl.shtml">Nederlands</option><option value="ko" data-url="https://all.accor.com/hotel/B197/index.ko.shtml">한국어</option><option value="tr" data-url="https://all.accor.com/hotel/B197/index.tr.shtml">Türkçe</option><option value="ar" data-url="https://all.accor.com/hotel/B197/index.ar.shtml">العربية</option><option value="th" data-url="https://all.accor.com/hotel/B197/index.th.shtml">ไทย</option><option value="sv" data-url="https://all.accor.com/hotel/B197/index.sv.shtml">Svenska</option></select></li></ul>
+</div>
+	<span class="book_close"></span>
+
+</div>
+
+		</div>
+	</header>
+	<div id="main_slideshow" class="loading">
+			</div><div class="w-container"><!-- Generated by Accor Admin Customizations plugin -->
+<div class="std_breadcrumb tpl_room"><ul itemscope itemtype="http://schema.org/BreadcrumbList" class="aac_bcrumb_list "><li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem" class="aac_bcrumb_itm el_0 pid_4 typ_home"><a itemprop="item" href="https://www.sofitel-dubai-theobelisk.com/"><span itemprop="name">Home</span></a><meta itemprop="position" content="1"/></li><li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem" class="aac_bcrumb_itm el_1 pid_7 typ_ancestor"><a itemprop="item" href="https://www.sofitel-dubai-theobelisk.com/hotel-rooms-suites/"><span itemprop="name">Hotel Rooms &amp; Suites</span></a><meta itemprop="position" content="2"/></li><li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem" class="aac_bcrumb_itm el_2 pid_15 typ_self"><a itemprop="item" href="https://www.sofitel-dubai-theobelisk.com/hotel-rooms-suites/luxury-room/"><span itemprop="name">Luxury Room</span></a><meta itemprop="position" content="3"/></li></ul></div></div>
+<div class="w-container room-content">
+	<h1 class="slideshow_title">Luxury Room</h1>
+	<div class="high wp__thecontent"><p>Featuring everything a well-versed traveler expects in Dubai hotels, the Luxury Rooms in Sofitel Dubai The Obelisk offer 55 – 61 square meters (592 &#8211; 657 square feet) of chic, art deco design. Guests staying in these 5-star rooms can enjoy a king-size Sofitel MY BED, working area, shower, and bathtub complemented by Balmain bath amenities. Luxury Rooms can accommodate up to 2 adults and 1 child (up to 4 years).</p>
+<p><a class="custom_book_button" href="https://my.matterport.com/show/?m=rXXzPLCAtDy" target="_blank" rel="noopener">360° Virtual Tour</a></p>
+</div>
+	        <div class="book"><a data-xiti="rooms::roomstype::bookthisroom" href="javascript:void(0);" class="btn book_room">Book this room</a></div>
+	</div>
+
+<div id="services" style="background-image:url(https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2021/01/11133721/Sofitel-Dubai-Wafi-Luxury-Room-Bedroom-Skyline-View-Image2_WEB.jpg)">
+	<div class="service">
+		<h2>Room Features</h2>
+		<div>
+			<div>
+			<ul>
+				<li>- Size 55 - 61 sq. m. (592 - 657 sq. ft.)</li>
+							<li>- Sofitel MY BED</li>
+							<li>- Working Area</li>
+							<li>- Shower and Bathtub</li>
+							<li>- Balmain Bath Amenities</li>
+							<li>- Complimentary Wi-Fi</li>
+							<li>- 55’’ TV</li>
+							<li>- 'Geneva' Bluetooth Sound System</li>
+							<li>- Nespresso Coffee</li>
+			</ul>			</div>
+		</div>
+			</div>
+</div>
+<div class="w-container room-upscale">
+	<div class="w-resp">
+				<a  href="https://www.sofitel-dubai-theobelisk.com/hotel-rooms-suites/luxury-club-room/">
+			<div id="upscale">
+				<h3>Upgrade to Luxury Club Room</h3>
+				<p>Featuring everything a well-versed traveler expects from a 5-star Dubai hotel, Luxury Club Rooms grant access to Club Millésime, with exclusive services and amenities including personalized check-in and...</p>
+				<div><span class="btn">Read more</span></div>
+			</div>
+		</a>
+		<img class="resp" src="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15182916/Sofitel-Dubai-Wafi-Luxury-Room-Bedroom-Skyline-View-Image1_WEB.jpg" width="1200" height="800" alt="luxury-club-room">
+	</div>
+</div>
+<div id="special_offers" class="section">
+	<div class="w-container">
+		<h2>Special offers</h2>
+		<hr>
+		<div class="high wp__thecontent"><p style="text-align: center">Check out our special offers for hotel stays, dining, spa and wellness and more below.</p>
+</div>
+        <div>
+            <a href="https://www.sofitel-dubai-theobelisk.com/special-offers/" class="light-btn">
+				See all offers            </a>
+        </div>
+                <ul>
+				<li class="w-resp">
+			<a data-xiti="rooms::roomstype::offerpush&f1=[La Vue on 51st]" href="https://www.sofitel-dubai-theobelisk.com/offers/la-vue-on-51st/">
+				<div>
+					<div><h3 class="subheading nodoubleletters">La Vue on 51st</h3></div>
+					<p>An Elegant Dining Experience Above the City
+Indulge in a refined European-style dining experience at Club Millésime, where seasonal ingredients...</p>
+					<span class="btn">Read more</span>
+				</div>
+				<img class="resp" src="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2026/04/24074323/microsite-special-offers-banner-360x490.png" alt="la-vue-on-51st" width="360" height="490">
+				<div class="overlay"></div>
+			</a>
+		</li>
+				<li class="w-resp">
+			<a data-xiti="rooms::roomstype::offerpush&f1=[Local Staycation: Luxury Upgrade with 25% Off Dining and Spa]" href="https://www.sofitel-dubai-theobelisk.com/offers/local-staycation-luxury-upgrade-with-25-off-dining-spa/">
+				<div>
+					<div><h3 class="subheading nodoubleletters">Local Staycation: Luxury Upgrade with 25% Off Dining &amp; Spa</h3></div>
+					<p>Your Luxury Urban Retreat Awaits
+Unwind with Complimentary Luxury Room Upgrade, Breakfast, Early Check-In, Late Check-Out, and 25% off Dining...</p>
+					<span class="btn">Read more</span>
+				</div>
+				<img class="resp" src="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2025/07/15092307/Sofitel-Dubai-The-Obelisk-Soleil-Pool-Lounge-Day-Image-6-360x490.jpg" alt="local-staycation-luxury-upgrade-with-25-off-dining-spa" width="360" height="490">
+				<div class="overlay"></div>
+			</a>
+		</li>
+				<li class="w-resp">
+			<a data-xiti="rooms::roomstype::offerpush&f1=[Stay and Savor Local Flavors]" href="https://www.sofitel-dubai-theobelisk.com/offers/stay-savor-local-flavors/">
+				<div>
+					<div><h3 class="subheading nodoubleletters">Stay &amp; Savor Local Flavors</h3></div>
+					<p>Stay and Savor: Half Board Package with Three-course Menu
+Elevate your stay with a curated three-course dining experience including house...</p>
+					<span class="btn">Read more</span>
+				</div>
+				<img class="resp" src="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2026/02/19070310/4-360x490.png" alt="stay-savor-local-flavors" width="360" height="490">
+				<div class="overlay"></div>
+			</a>
+		</li>
+				</ul>
+	</div>
+</div>
+<div id="stay_in_touch" class="social-section">
+	<div class="w-container social-section__wrapper">
+		<h2 class="social-section__title">
+			Follow us		</h2>
+		<p class="social-section__body">
+			Catch up on all the latest news and events.		</p>
+		<ul class="social-section__ul">
+								<li class="social-section__li social-section__li--facebook">
+						<a class="social-section__a" href="https://www.facebook.com/SofitelTheObelisk/" target="_blank"
+							data-xiti-clic="S" data-xiti="transverse::footer::facebook">
+							<img alt="facebook" width="50" height="50"
+								src="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/icon-facebook-black.svg" class="social-section__img" >
+						</a>
+					</li>					<li class="social-section__li social-section__li--linkedin">
+						<a class="social-section__a" href="https://www.linkedin.com/company/sofiteltheobelisk" target="_blank"
+							data-xiti-clic="S" data-xiti="transverse::footer::linkedin">
+							<img alt="linkedin" width="50" height="50"
+								src="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/icon-linkedin-black.svg" class="social-section__img" >
+						</a>
+					</li>					<li class="social-section__li social-section__li--instagram">
+						<a class="social-section__a" href="https://www.instagram.com/sofiteltheobelisk/" target="_blank"
+							data-xiti-clic="S" data-xiti="transverse::footer::instagram">
+							<img alt="instagram" width="50" height="50"
+								src="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/icon-instagram-black.svg" class="social-section__img" >
+						</a>
+					</li>					<li class="social-section__li social-section__li--youtube">
+						<a class="social-section__a" href="https://www.youtube.com/channel/UClb81nvNLTyWppJiPVSNRgQ" target="_blank"
+							data-xiti-clic="S" data-xiti="transverse::footer::youtube">
+							<img alt="youtube" width="50" height="50"
+								src="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/images/icon-youtube-black.svg" class="social-section__img" >
+						</a>
+					</li>		</ul>
+	</div>
+</div>
+
+<footer id="footer" class="section">
+  <div class="w-container">
+
+    	<div class="newsletter">
+		<h2 class="nodoubleletters">Newsletter</h2>
+		<form method="post" action="https://www.sofitel-dubai-theobelisk.com/newsletter/">
+			<input type="email" name="email" required placeholder="Enter your email">
+			<input data-xiti-clic="S" data-xiti="transverse::footer::newsletterclick" type="submit" class="btn" value="Subscribe">
+		</form>
+	</div>
+	
+    <div>
+
+      
+      	<ul class="footer-pages__ul">
+		            <li class="footer-pages__li footer-pages__li--contact-us">
+                <a class="" class=""
+                   class="footer-pages__a" href="https://www.sofitel-dubai-theobelisk.com/contact-us/">
+                    Contact us                </a>
+            </li>
+			            <li class="footer-pages__li footer-pages__li--the-french-zest">
+                <a class="" class=""
+                   class="footer-pages__a" href="https://sofitel.accor.com" target="_blank">
+                    The French Zest                </a>
+            </li>
+			            <li class="footer-pages__li footer-pages__li--all-accor-live-limitless">
+                <a class="" class=""
+                   class="footer-pages__a" href="https://all.accor.com/loyalty-program/reasonstojoin/index.en.shtml" data-xiti-clic="S" rel="external" target="_blank">
+                    All – Accor Live Limitless                </a>
+            </li>
+			            <li class="footer-pages__li footer-pages__li--sitemap">
+                <a class="" class=""
+                   class="footer-pages__a" href="https://www.sofitel-dubai-theobelisk.com/sitemap/">
+                    Sitemap                </a>
+            </li>
+			            <li class="footer-pages__li footer-pages__li--legal-notice">
+                <a class="" class=""
+                   class="footer-pages__a" href="https://www.sofitel-dubai-theobelisk.com/legal-notice/">
+                    Legal Notice                </a>
+            </li>
+			            <li class="footer-pages__li footer-pages__li--careers">
+                <a class="" class=""
+                   class="footer-pages__a" href="https://careers.accor.com/global/en/" rel="external" target="_blank">
+                    Careers                </a>
+            </li>
+			            <li class="footer-pages__li footer-pages__li--cookie-policy-preferences">
+                <a class="footerhighlight" class=""
+                   class="footer-pages__a" href="https://www.sofitel-dubai-theobelisk.com/cookie-policy-preferences/">
+                    Cookie Policy &amp; Preferences                </a>
+            </li>
+				</ul>
+	
+    </div>
+
+    	<div class="mobile_apps">
+		<div>
+			<h2 class="nodoubleletters">Accor All App</h2>
+			<div id="mobile_apps"><ul class="mobile_apps"><li class="google"><a target="_blank" rel="external" href="https://bok7.app.link/327WpI9o3W?%243p=a_custom_152976&~customer_keyword=Owned&~customer_placement=site&~customer_ad_name=Footer_minisite&~customer_ad_set_name=Sofitel">&nbsp;</a></li><li class="apple"><a target="_blank" rel="external" href="https://bok7.app.link/327WpI9o3W?%243p=a_custom_152976&~customer_keyword=Owned&~customer_placement=site&~customer_ad_name=Footer_minisite&~customer_ad_set_name=Sofitel">&nbsp;</a></li></ul></div><script>var _mobile_app_string = 'find all your <strong>sofitel hotels</strong> <span><small>in</small> the mobile app<strong>accorhotels</strong> </span>';</script>
+		</div>
+	</div>
+  </div>
+
+  <div id="copyright" class="copyright">
+	<div class="w-container copyright__wrapper">
+		<p>&copy; sofitel 2026. The symbol of french elegance in luxury hospitality around the world            &nbsp;|&nbsp;<a rel="nofollow" target="_blank" href="https://www.d-edge.com/?utm_source=Accor_hotel_website&utm_medium=link&utm_campaign=credits">Website Design</a>                |
+                <a href="https://www.sofitel-dubai-theobelisk.com/web-accessibility/">Web Accessibility</a>
+                    </p>
+	</div>
+</div>  </footer>
+
+
+  <div class="main_slideshow">
+    <ul class="cycle">
+                <li>
+            <img class="resp" src="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2021/08/11060441/deluxe_harbour_web.jpg" 
+ srcset="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2021/08/11060441/deluxe_harbour_web-300x200.jpg 300w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2021/08/11060441/deluxe_harbour_web-768x512.jpg 768w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2021/08/11060441/deluxe_harbour_web-1024x683.jpg 1024w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2021/08/11060441/deluxe_harbour_web-585x390.jpg 585w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2021/08/11060441/deluxe_harbour_web-1170x780.jpg 1170w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2021/08/11060441/deluxe_harbour_web-923x615.jpg 923w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2021/08/11060441/deluxe_harbour_web-150x100.jpg 150w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2021/08/11060441/deluxe_harbour_web.jpg 1500w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2021/08/11060441/deluxe_harbour_web.jpg 2x" 
+sizes="(min-width: 300w) 300w, (min-width: 768w) 768w, (min-width: 1024w) 1024w, (min-width: 1200w) 1200w" 
+ width="1500"
+                 height="1000"
+                 alt="luxury-room">
+          </li>
+                  <li>
+            <img class="resp" src="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174726/SOE4B61.jpg" 
+ srcset="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174726/SOE4B61-300x200.jpg 300w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174726/SOE4B61-768x512.jpg 768w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174726/SOE4B61-1024x683.jpg 1024w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174726/SOE4B61-585x390.jpg 585w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174726/SOE4B61-1170x780.jpg 1170w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174726/SOE4B61-923x615.jpg 923w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174726/SOE4B61-150x100.jpg 150w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174726/SOE4B61.jpg 1200w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174726/SOE4B61.jpg 2x" 
+sizes="(min-width: 300w) 300w, (min-width: 768w) 768w, (min-width: 1024w) 1024w, (min-width: 1200w) 1200w" 
+ width="1200"
+                 height="800"
+                 alt="luxury-room">
+          </li>
+                  <li>
+            <img class="resp" src="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15175223/SO28D81.jpg" 
+ srcset="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15175223/SO28D81-300x200.jpg 300w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15175223/SO28D81-768x512.jpg 768w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15175223/SO28D81-1024x683.jpg 1024w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15175223/SO28D81-585x390.jpg 585w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15175223/SO28D81-1170x780.jpg 1170w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15175223/SO28D81-923x615.jpg 923w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15175223/SO28D81-150x100.jpg 150w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15175223/SO28D81.jpg 1200w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15175223/SO28D81.jpg 2x" 
+sizes="(min-width: 300w) 300w, (min-width: 768w) 768w, (min-width: 1024w) 1024w, (min-width: 1200w) 1200w" 
+ width="1200"
+                 height="800"
+                 alt="luxury-room">
+          </li>
+                  <li>
+            <img class="resp" src="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174723/SOCB9C1.jpg" 
+ srcset="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174723/SOCB9C1-300x200.jpg 300w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174723/SOCB9C1-768x512.jpg 768w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174723/SOCB9C1-1024x683.jpg 1024w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174723/SOCB9C1-585x390.jpg 585w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174723/SOCB9C1-1170x780.jpg 1170w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174723/SOCB9C1-923x615.jpg 923w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174723/SOCB9C1-150x100.jpg 150w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174723/SOCB9C1.jpg 1200w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2020/06/15174723/SOCB9C1.jpg 2x" 
+sizes="(min-width: 300w) 300w, (min-width: 768w) 768w, (min-width: 1024w) 1024w, (min-width: 1200w) 1200w" 
+ width="1200"
+                 height="800"
+                 alt="luxury-room">
+          </li>
+            </ul>
+          <div id="paging">
+        <div></div>
+      </div>      </div>
+  
+	<a href="javascript:void(0);" data-xiti="transverse::book" id="book_button" data-wording="Book a room" class="">Book</a>
+<div id="book_panel">
+	<div class="title">
+		<div class="hotelname">Sofitel Dubai The Obelisk</div>
+		<div class="bookyourstay">Book your stay</div>
+	</div>
+	<form id="bookingform-popin" class="singledp bf_multiroom clearfix bf_multiroom-singledp">
+   <!-- Single datepicker check in/out -->
+   <div class="bf_field bf_checkinout ">
+       <div class="checkinout_wrapper"><div class="checkinout"></div></div>
+       <div class="field">
+       	<label>Check-in</label>
+       	<div class="checkin"></div>
+       </div>
+       <div class="field">
+          	<label>Check-out</label>
+       	<div class="checkout"></div>
+       </div>
+   </div>
+    <input type="hidden" name="goto" value="search_all_stays" />
+
+        <div class="bf_fields bf_dates">
+			<p>From <span id="startDate"></span> &nbsp;&nbsp;to <span id="endDate"></span></p>
+		</div>
+        <div class="bf_fields">
+            <script id="bf_room_fields_template" type="text/html" style="display:none;" no-loader >
+                <div class="bf_room_NNN_container bf_room_container">
+                    <div class="bf_room_title">Room {NNN}</div>
+                    <!-- Number of adults -->
+                    <div class="bf_field bf_room_NNN_adultNumber bf_select ">
+                        <label for="room_NNN_adultNumber_select" class="bf_label">Adults</label>
+                        <select name="room[NNN].adultNumber" id="room_NNN_adultNumber_select" class="bf_input_select ">
+                            <option value="1" selected="selected">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option>
+                        </select>
+                    </div>
+                    <!-- Number of children -->
+                    <div class="bf_field bf_room_NNN_childrenNumber bf_select ">
+                        <label for="room_NNN_childrenNumber_select" class="bf_label">Children</label>
+                        <select name="room[NNN].childrenNumber" id="room_NNN_childrenNumber_select" class="bf_input_select ">
+                            <option value="0" selected="selected">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option>
+                        </select>
+                    </div>
+                    <div class="bf_room_NNN_childrenages bf_childrenages">
+                        <div class="bf_ca_wrap">
+                        	<div class="bf_field bf_room_NNN_childrenAge0 bf_select " style="display:none;">
+                        	    <label class="bf_label">Children's age</label>
+                        	    <select name="room[NNN].childrenAge[0]" id="room_NNN_childrenAge0_select" class="bf_input_select ">
+                        	        <option value="0" selected="selected">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option>
+                        	    </select>
+                        	</div>
+                        	<div class="bf_field bf_room_NNN_childrenAge1 bf_select " style="display:none;">
+                        	    <select name="room[NNN].childrenAge[1]" id="room_NNN_childrenAge1_select" class="bf_input_select ">
+                        	        <option value="0" selected="selected">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option>
+                        	    </select>
+                        	</div>
+                        	<div class="bf_field bf_room_NNN_childrenAge2 bf_select " style="display:none;">
+                        	    <select name="room[NNN].childrenAge[2]" id="room_NNN_childrenAge2_select" class="bf_input_select ">
+                        	        <option value="0" selected="selected">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option>
+                        	    </select>
+                        	</div>
+                        </div>                    </div>
+                </div>
+            </script>
+            <!-- Number of rooms -->
+            <div class="bf_field bf_roomNumber bf_select ">
+                <label for="roomNumber_select" class="bf_label">Rooms</label>
+                <select name="roomNumber" id="roomNumber_select" class="bf_input_select ">
+                    <option value="1" selected="selected">1</option><option value="2">2</option><option value="3">3</option>
+                </select>
+            </div>            <div class="bf_roomscontainer">
+                <div class="bf_room_0_container bf_room_container">
+                    <div class="bf_room_title">Room 1</div>
+                    <!-- Number of adults -->
+                    <div class="bf_field bf_room_0_adultNumber bf_select ">
+                        <label for="room_0_adultNumber_select" class="bf_label">Adults</label>
+                        <select name="room[0].adultNumber" id="room_0_adultNumber_select" class="bf_input_select ">
+                            <option value="1" selected="selected">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option>
+                        </select>
+                    </div>                    <!-- Number of children -->
+                    <div class="bf_field bf_room_0_childrenNumber bf_select ">
+                        <label for="room_0_childrenNumber_select" class="bf_label">Children</label>
+                        <select name="room[0].childrenNumber" id="room_0_childrenNumber_select" class="bf_input_select ">
+                            <option value="0" selected="selected">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option>
+                        </select>
+                    </div>                    <div class="bf_room_0_childrenages bf_childrenages">
+                        
+                        <div class="bf_ca_wrap">
+                        	<div class="bf_field bf_room_0_childrenAge0 bf_select " style="display:none">
+                        	    <label class="bf_label">Children's age</label>
+                        	    <select name="room[0].childrenAge[0]" id="room_0_childrenAge0_select" class="bf_input_select ">
+                        	        <option value="0" selected="selected">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option>
+                        	    </select>
+                        	</div>
+                        	<div class="bf_field bf_room_0_childrenAge1 bf_select " style="display:none">
+                        	    <select name="room[0].childrenAge[1]" id="room_0_childrenAge1_select" class="bf_input_select ">
+                        	        <option value="0" selected="selected">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option>
+                        	    </select>
+                        	</div>
+                        	<div class="bf_field bf_room_0_childrenAge2 bf_select " style="display:none">
+                        	    <select name="room[0].childrenAge[2]" id="room_0_childrenAge2_select" class="bf_input_select ">
+                        	        <option value="0" selected="selected">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option>
+                        	    </select>
+                        	</div>
+                        </div>                    </div>
+                </div>            </div>
+
+            <!-- fidelityCardNumber -->
+            <div class="bf_field bf_fidelityCardNumber bf_text ">
+                <label for="fidelityCardNumber_dp" class="bf_label">Loyalty program</label>
+                <input type="text" name="fidelityCardNumber" id="fidelityCardNumber_dp" value="" class="bf_input_text " />
+            </div>            <!-- preferredCode -->
+            <div class="bf_field bf_preferredCode bf_text ">
+                <label for="preferredCode_dp" class="bf_label">Preferential code</label>
+                <input type="text" name="preferredCode" id="preferredCode_dp" value="" class="bf_input_text " />
+            </div>
+                <input type="hidden" name="brand" value="sofitel">
+            
+                <input type="hidden" name="dayIn" value="01">
+                <input type="hidden" name="monthIn" value="05">
+                <input type="hidden" name="yearIn" value="2026">
+                <input type="hidden" name="nightNb" value="1">
+            
+			<input type="submit" class="submit" value="Book Now" />
+        </div>
+
+
+</form>	<span class="book_close"></span>
+</div>
+
+<div id="gallery_popin"></div>
+
+<div class="book_overlay"></div>
+
+</div><!-- #wrapper -->
+</div><!-- #container -->
+
+<link rel="preload" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/css/jquery-ui.base.min.css" as="style" onload="this.rel='stylesheet'">
+					<noscript><link rel="stylesheet" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/css/jquery-ui.base.min.css"></noscript><link rel="preload" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/css/reset.css" as="style" onload="this.rel='stylesheet'">
+					<noscript><link rel="stylesheet" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/css/reset.css"></noscript><link rel="preload" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/css/jquery.fancybox.css" as="style" onload="this.rel='stylesheet'">
+					<noscript><link rel="stylesheet" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/css/jquery.fancybox.css"></noscript><link rel="preload" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/css/custom.css" as="style" onload="this.rel='stylesheet'">
+					<noscript><link rel="stylesheet" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/css/custom.css"></noscript>
+		<script>
+		/*! loadCSS: load a CSS file asynchronously. [c]2016 @scottjehl, Filament Group, Inc. Licensed MIT */
+		(function(w){
+			"use strict";
+			/* exported loadCSS */
+			var loadCSS = function( href, before, media ){
+				// Arguments explained:
+				// `href` [REQUIRED] is the URL for your CSS file.
+				// `before` [OPTIONAL] is the element the script should use as a reference for injecting our stylesheet <link> before
+					// By default, loadCSS attempts to inject the link after the last stylesheet or script in the DOM. However, you might desire a more specific location in your document.
+				// `media` [OPTIONAL] is the media type or query of the stylesheet. By default it will be 'all'
+				var doc = w.document;
+				var ss = doc.createElement( "link" );
+				var ref;
+				if( before ){
+					ref = before;
+				}
+				else {
+					var refs = ( doc.body || doc.getElementsByTagName( "head" )[ 0 ] ).childNodes;
+					ref = refs[ refs.length - 1];
+				}
+
+				var sheets = doc.styleSheets;
+				ss.rel = "stylesheet";
+				ss.href = href;
+				// temporarily set media to something inapplicable to ensure it'll fetch without blocking render
+				ss.media = "only x";
+
+				// wait until body is defined before injecting link. This ensures a non-blocking load in IE11.
+				function ready( cb ){
+					if( doc.body ){
+						return cb();
+					}
+					setTimeout(function(){
+						ready( cb );
+					});
+				}
+				// Inject link
+					// Note: the ternary preserves the existing behavior of "before" argument, but we could choose to change the argument to "after" in a later release and standardize on ref.nextSibling for all refs
+					// Note: `insertBefore` is used instead of `appendChild`, for safety re: http://www.paulirish.com/2011/surefire-dom-element-insertion/
+				ready( function(){
+					ref.parentNode.insertBefore( ss, ( before ? ref : ref.nextSibling ) );
+				});
+				// A method (exposed on return object for external use) that mimics onload by polling until document.styleSheets until it includes the new sheet.
+				var onloadcssdefined = function( cb ){
+					var resolvedHref = ss.href;
+					var i = sheets.length;
+					while( i-- ){
+						if( sheets[ i ].href === resolvedHref ){
+							return cb();
+						}
+					}
+					setTimeout(function() {
+						onloadcssdefined( cb );
+					});
+				};
+
+				function loadCB(){
+					if( ss.addEventListener ){
+						ss.removeEventListener( "load", loadCB );
+					}
+					ss.media = media || "all";
+				}
+
+				// once loaded, set link's media back to `all` so that the stylesheet applies once it loads
+				if( ss.addEventListener ){
+					ss.addEventListener( "load", loadCB);
+				}
+				ss.onloadcssdefined = onloadcssdefined;
+				onloadcssdefined( loadCB );
+				return ss;
+			};
+			// commonjs
+			if( typeof exports !== "undefined" ){
+				exports.loadCSS = loadCSS;
+			}
+			else {
+				w.loadCSS = loadCSS;
+			}
+		}( typeof global !== "undefined" ? global : this ));
+
+		/* CSS rel=preload polyfill (from src/cssrelpreload.js) */
+		/* CSS rel=preload polyfill. Depends on loadCSS function */
+		(function( w ){
+		  // rel=preload support test
+		  if( !w.loadCSS ){
+		    return;
+		  }
+		  var rp = loadCSS.relpreload = {};
+		  rp.support = function(){
+		    try {
+		      return w.document.createElement("link").relList.supports( "preload" );
+		    } catch (e) {}
+		  };
+
+		  // loop preload links and fetch using loadCSS
+		  rp.poly = function(){
+		    var links = w.document.getElementsByTagName( "link" );
+		    for( var i = 0; i < links.length; i++ ){
+		      var link = links[ i ];
+		      if( link.rel === "preload" && link.getAttribute( "as" ) === "style" ){
+		        w.loadCSS( link.href, link );
+		        link.rel = null;
+		      }
+		    }
+		  };
+
+		  // if link[rel=preload] is not supported, we must fetch the CSS manually using loadCSS
+		  if( !rp.support() ){
+		    rp.poly();
+		    var run = w.setInterval( rp.poly, 300 );
+		    if( w.addEventListener ){
+		      w.addEventListener( "load", function(){
+		        w.clearInterval( run );
+		      } )
+		    }
+		  }
+		}( this ));
+
+		</script>	<script type="text/javascript" no-loader>
+		window.accorBookingArgs = {"brand":"sofitel","destination":"B197","code_langue":"gb","merchantid":"MS-B197","force_currency":false,"sbe_enable":false,"useAccorTrackingDecorator":true};
+	</script>
+	        <!-- Accor Tracking Decorator by accor booking plugin-->
+        <script type="text/javascript" no-loader>
+            // Create the variable if it doesn't exist
+            var _AccorTrackingDecorator = _AccorTrackingDecorator || {};
+
+            _AccorTrackingDecorator.config = {"merchantid":"MS-B197","hotelID":"B197","handleGoogleAnalytics":true,"autoDecorate":true,"debug":false,"isBrandSite":false,"brandName":"sofitel"};
+
+                    // Added by accor Admin Customizations plugin
+        _AccorTrackingDecorator.config.postDecorateCallback = function (params) {
+            if (typeof params == 'object') {
+                params.origin = "sofitel";
+            }
+            return params;
+        };
+                </script>
+                    <script async src="//staticaws.fbwebprogram.com/accor_tracking_decorator/decorator.js"></script>
+            <div id="dedge_footer-popup-content" style="display:none"><div class="dedge_popup__inner __inner cleanslate"><div class="popup__image"><img width="1024" height="531" fetchpriority="high" src="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2025/07/15092307/Sofitel-Dubai-The-Obelisk-Soleil-Pool-Lounge-Day-Image-6-1024x531.jpg" class="attachment-large size-large" alt="" srcset="https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2025/07/15092307/Sofitel-Dubai-The-Obelisk-Soleil-Pool-Lounge-Day-Image-6-1024x531.jpg 1024w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2025/07/15092307/Sofitel-Dubai-The-Obelisk-Soleil-Pool-Lounge-Day-Image-6-300x156.jpg 300w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2025/07/15092307/Sofitel-Dubai-The-Obelisk-Soleil-Pool-Lounge-Day-Image-6-768x398.jpg 768w, https://dq5r178u4t83b.cloudfront.net/wp-content/uploads/sites/125/2025/07/15092307/Sofitel-Dubai-The-Obelisk-Soleil-Pool-Lounge-Day-Image-6-1186x615.jpg 1186w" sizes="(max-width: 1024px) 100vw, 1024px" /></div><div class="popup__content"><h2>Local Staycation Offer: Luxury Room Upgrade with 25% Off Dining &amp; Spa</h2>
+<p>Your luxury urban retreat awaits! Plan your next Dubai staycation and discover award-winning dining, world-class wellness, and other local-recommended experiences during your stay.</p>
+<p><strong>Your local staycation includes:</strong></p>
+<p>• <strong>Early check-in</strong> from 10am<br />
+• <strong>Late check-out</strong> until 4pm<br />
+• <strong>Complimentary Breakfast</strong> daily<br />
+• <strong>Complimentary Luxury Room</strong> <strong>upgrade</strong> from Deluxe Room<br />
+• <strong>25% off Dining</strong> across our Restaurants &amp; Bars and Room Service<br />
+• <strong>25% off Spa treatments</strong> at Sofitel Spa With L&#8217;Occitane</p>
+<p>Book now until 30 September, 2026.</p>
+<p><a class="custom_book_button" href="https://www.sofitel-dubai-theobelisk.com/offers/local-staycation-luxury-upgrade-with-25-off-dining-spa/" target="_blank" rel="noopener">Unlock Offer</a></p>
+</div></div></div><a id="dedgepopuptrigger" href="#dedge_footer-popup-content" data-type="html" class="dedge-popup" style="display:none"></a><!--    <script async src="--><!--/js/child.js"></script>-->
+    <link rel="stylesheet" href="https://www.sofitel-dubai-theobelisk.com/wp-content/themes/Sofitel-dubai-wafi/css/child.css">
+        <script>
+        var hiddenButton = "0";
+    </script>
+    			<!-- Accor Booking - AccorMobileBookingForm->add_assets() -->
+			<!-- Mobile QS: Popin -->
+<div style="display: none;" id="ab_mobile_qs_wrapper">
+	<div class="popin_content">
+		<a href="javascript:;" class="close">X</a>
+		<div class="popin_title">Sofitel Dubai The Obelisk</div>
+		<div class="form_ctx">
+			<!-- Form will be injected here -->
+		</div>
+	</div>
+</div>
+<!-- Mobile QS: Source holder -->
+<div style="display: none" id="mobile_qs_source_holder">
+	<form class="bf_multiroom ab_mobile_qs">
+		<input type="hidden" name="goto" value="search_all_stays"/>
+		<div class="qs_title">Book your stay</div>
+			<div class="bf_fields">
+				<script id="bf_room_fields_template" type="text/html" style="display:none;" no-loader >
+				    <div class="bf_room_NNN_container bf_room_container">
+				        <div class="bf_room_title">Room {NNN}</div>
+				        <!-- Number of adults -->
+				        <div class="bf_field bf_room_NNN_adultNumber bf_select ">
+				            <label for="room_NNN_adultNumber_select" class="bf_label">Adults</label>
+				            <select name="room[NNN].adultNumber" id="room_NNN_adultNumber_select" class="bf_input_select ">
+				                <option value="1" selected="selected">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option>
+				            </select>
+				        </div>
+				        <!-- Number of children -->
+				        <div class="bf_field bf_room_NNN_childrenNumber bf_select ">
+				            <label for="room_NNN_childrenNumber_select" class="bf_label">Children</label>
+				            <select name="room[NNN].childrenNumber" id="room_NNN_childrenNumber_select" class="bf_input_select ">
+				                <option value="0" selected="selected">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option>
+				            </select>
+				        </div>
+				        <div class="bf_room_NNN_childrenages bf_childrenages">
+				            <div class="bf_field bf_room_NNN_childrenAge0 bf_select " style="display:none;">
+				                <label for="room_NNN_childrenAge0_select" class="bf_label">Age of first child</label>
+				                <select name="room[NNN].childrenAge[0]" id="room_NNN_childrenAge0_select" class="bf_input_select ">
+				                    <option value="0" selected="selected">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option>
+				                </select>
+				            </div>
+				            <div class="bf_field bf_room_NNN_childrenAge1 bf_select " style="display:none;">
+				                <label for="room_NNN_childrenAge1_select" class="bf_label">Age of second child</label>
+				                <select name="room[NNN].childrenAge[1]" id="room_NNN_childrenAge1_select" class="bf_input_select ">
+				                    <option value="0" selected="selected">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option>
+				                </select>
+				            </div>
+				            <div class="bf_field bf_room_NNN_childrenAge2 bf_select " style="display:none;">
+				                <label for="room_NNN_childrenAge2_select" class="bf_label">Age of third child</label>
+				                <select name="room[NNN].childrenAge[2]" id="room_NNN_childrenAge2_select" class="bf_input_select ">
+				                    <option value="0" selected="selected">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option>
+				                </select>
+				            </div>
+				        </div>
+				    </div>
+				</script>				<!-- Checkin date -->
+				<div class="bf_field bf_checkin bf_text ">
+				    <label for="checkin_dp" class="bf_label">Check-in</label>
+				    <input type="text" name="checkin" id="checkin_dp" readonly="readonly" value="" class="bf_input_text " />
+				</div>				<!-- Checkout date -->
+				<div class="bf_field bf_checkout bf_text ">
+				    <label for="checkout_dp" class="bf_label">Check-out</label>
+				    <input type="text" name="checkout" id="checkout_dp" readonly="readonly" value="" class="bf_input_text " />
+				</div>
+				<!-- Number of rooms -->
+				<div class="bf_field bf_roomNumber bf_select ">
+				    <label for="roomNumber_select" class="bf_label">Rooms</label>
+				    <select name="roomNumber" id="roomNumber_select" class="bf_input_select ">
+				        <option value="1" selected="selected">1</option><option value="2">2</option><option value="3">3</option>
+				    </select>
+				</div>				<div class="bf_roomscontainer">
+					<div class="bf_room_0_container bf_room_container">
+					    <div class="bf_room_title">Room 1</div>
+					    <!-- Number of adults -->
+					    <div class="bf_field bf_room_0_adultNumber bf_select ">
+					        <label for="room_0_adultNumber_select" class="bf_label">Adults</label>
+					        <select name="room[0].adultNumber" id="room_0_adultNumber_select" class="bf_input_select ">
+					            <option value="1" selected="selected">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option>
+					        </select>
+					    </div>					    <!-- Number of children -->
+					    <div class="bf_field bf_room_0_childrenNumber bf_select ">
+					        <label for="room_0_childrenNumber_select" class="bf_label">Children</label>
+					        <select name="room[0].childrenNumber" id="room_0_childrenNumber_select" class="bf_input_select ">
+					            <option value="0" selected="selected">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option>
+					        </select>
+					    </div>					    <div class="bf_room_0_childrenages bf_childrenages">
+					        <div class="bf_field bf_room_0_childrenAge0 bf_select " style="display:none">
+					            <label for="room_0_childrenAge0_select" class="bf_label">Age of first child</label>
+					            <select name="room[0].childrenAge[0]" id="room_0_childrenAge0_select" class="bf_input_select ">
+					                <option value="0" selected="selected">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option>
+					            </select>
+					        </div>
+					        <div class="bf_field bf_room_0_childrenAge1 bf_select " style="display:none">
+					            <label for="room_0_childrenAge1_select" class="bf_label">Age of second child</label>
+					            <select name="room[0].childrenAge[1]" id="room_0_childrenAge1_select" class="bf_input_select ">
+					                <option value="0" selected="selected">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option>
+					            </select>
+					        </div>
+					        <div class="bf_field bf_room_0_childrenAge2 bf_select " style="display:none">
+					            <label for="room_0_childrenAge2_select" class="bf_label">Age of third child</label>
+					            <select name="room[0].childrenAge[2]" id="room_0_childrenAge2_select" class="bf_input_select ">
+					                <option value="0" selected="selected">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option>
+					            </select>
+					        </div>					    </div>
+					</div>				</div>
+
+
+				<!-- fidelityCardNumber -->
+				<div class="bf_field bf_fidelityCardNumber bf_text ">
+				    <label for="fidelityCardNumber_dp" class="bf_label">Loyalty program</label>
+				    <input type="text" name="fidelityCardNumber" id="fidelityCardNumber_dp" value="" class="bf_input_text " />
+				</div>				<!-- preferredCode -->
+				<div class="bf_field bf_preferredCode bf_text ">
+				    <label for="preferredCode_dp" class="bf_label">Preferential code</label>
+				    <input type="text" name="preferredCode" id="preferredCode_dp" value="" class="bf_input_text " />
+				</div>
+				    <input type="hidden" name="brand" value="sofitel">
+				
+				    <input type="hidden" name="dayIn" value="01">
+				    <input type="hidden" name="monthIn" value="05">
+				    <input type="hidden" name="yearIn" value="2026">
+				    <input type="hidden" name="nightNb" value="1">
+				
+
+				<input type="submit" value="Book Now"/>
+			</div>
+	</form>
+</div>			<link rel='stylesheet' id='accor_booking_mobile_qs_css'  href='https://www.sofitel-dubai-theobelisk.com/wp-content/plugins/accor-booking/css/sofitel-template_mobile_qs.css?ver=20210129-FRHIParams' type='text/css' media='all' />
+			<script type="text/javascript" id='accor_booking_mobile_qs_js' src='https://www.sofitel-dubai-theobelisk.com/wp-content/plugins/accor-booking/js/mobile_qs.min.js?ver=20210129-FRHIParams'></script>
+			            <!-- Event tracking -->
+            <script no-loader>
+                var _accor_event_tracking_params = {"gua_ids":["UA-101675576-26"],"ga4_ids":["G-WE7JDMT7X1"],"hotel_brand":"sofitel","enable_experimental_mode":false,"domain":"www.sofitel-dubai-theobelisk.com"};
+                (function (w, d, s, u) {
+                    for (var i = 0; i < u.length; i++) {
+                        var f = d.getElementsByTagName(s)[0],
+                            j = d.createElement(s);
+                        j.async = true;
+                        j.src = u[i];
+                        f.parentNode.insertBefore(j, f)
+                    }
+                })(window, document, 'script', ["https:\/\/www.sofitel-dubai-theobelisk.com\/wp-content\/plugins\/accor-gtm\/js\/event_tracking.min.js","https:\/\/www.sofitel-dubai-theobelisk.com\/wp-content\/themes\/sofitel-template\/js\/event_tracking.js"]);
+            </script>
+            <!-- End Event tracking -->
+            			<script>
+				// Avoids auto load of tagmanagers
+                window.fb_cookie_law = window.fb_cookie_law || {};
+                __deCookieAccorGTMCustomerGTMAction = "always";
+			</script>
+		                <!-- Google Tag Manager DataLayer -->
+            <script type="text/javascript" no-loader>
+                var dataLayer =
+                [ {"hotel_id":"B197","hotel_name":"Sofitel Dubai The Obelisk","hotel_city":"Dubai","hotel_country":"United Arab Emirates","hotel_brand":"sofitel","gua_id":"UA-101675576-26","gua_id_hotel":"","gua_id_extra":"","gua_id_sofitel":"UA-101675576-26","gua_id_hotel_sofitel":"","gua_id_extra_sofitel":"","ga4_id":"G-WE7JDMT7X1","ga4_id_hotel":"","ga4_id_extra":"","ga4_id_sofitel":"G-WE7JDMT7X1","ga4_id_hotel_sofitel":"","ga4_id_extra_sofitel":"","site_domain":"www.sofitel-dubai-theobelisk.com","site_url":"https:\/\/www.sofitel-dubai-theobelisk.com","page_language":"en","device_type":"desktop","page_type":"room","sojern_pixel_id":"NONE"} ];
+            </script>
+                    <script no-loader>
+            AccorTagManagersAreLoaded = false;
+            AccorTagManagers = [];
+                                AccorTagManagers.push(function () {
+                        (function (w,d,s,l,i){w[l]= w[l]||[];w[l].push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+                            var f = d.getElementsByTagName(s)[0],j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+                            j.async = true; j.src = '//www.googletagmanager.com/gtm.js?id=' + i + dl;
+                            f.parentNode.insertBefore(j, f);
+                        })(window, document, 'script', "dataLayer", "GTM-TVWPC8");
+                    });
+                                AccorTagManagers.push(function () {
+                        (function (w,d,s,l,i){w[l]= w[l]||[];w[l].push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+                            var f = d.getElementsByTagName(s)[0],j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+                            j.async = true; j.src = '//www.googletagmanager.com/gtm.js?id=' + i + dl;
+                            f.parentNode.insertBefore(j, f);
+                        })(window, document, 'script', "dataLayer", "GTM-WJH536MN");
+                    });
+                        function loadAllTagManagers() {
+                if (AccorTagManagersAreLoaded) {
+                    return;
+                }
+                AccorTagManagersAreLoaded = true;
+                if (window.console && console.log) {
+                    console.log("Loading GTM");
+                }
+                for (var i=0; i<AccorTagManagers.length; i++) {
+                    AccorTagManagers[i]();
+                }
+            }
+            //FallBack for websites not using fb-cookie-law
+            setTimeout(function() {
+                if (typeof fb_cookie_law === 'undefined') {
+                    loadAllTagManagers();
+                }
+            }, 100);
+        </script>
+                    <script>
+                /* Magic ahead */
+                (function() {
+                    function loadTagManagers() {
+                        if (typeof AccorTagManagersAreLoaded !== 'undefined' && AccorTagManagersAreLoaded) {
+                            return;
+                        }
+                        AccorTagManagersAreLoaded = true;
+                        if (window.console && console.log) {
+                            console.log("Loading GTM in Macaron Mode");
+                        }
+                        for (var i=0; i<AccorTagManagers.length; i++) {
+                            if (i == 0) {
+                                // Global GTM is always loaded. consent is managed with triggers!!
+                                AccorTagManagers[i]();
+                            } else {
+                                switch (__deCookieAccorGTMCustomerGTMAction) {
+                                    case 'always':
+                                        AccorTagManagers[i]();
+                                        break;
+                                    case 'prefs':
+                                    case 'stats':
+                                    case 'ads':
+                                    case 'unknown':
+                                        dedge_macaron_on_consent(
+                                            __deCookieAccorGTMCustomerGTMAction,
+                                            (function(fn) {
+                                                return function() {
+                                                    fn();
+                                                };
+                                            })(AccorTagManagers[i]),
+                                            (function(index) {
+                                                return function() {
+                                                    window.console && console.log('Denied consent for '+ __deCookieAccorGTMCustomerGTMAction +', Skipping GTM', index);
+                                                };
+                                            })(i)
+
+                                        );
+                                        break;
+                                    case 'never':
+                                    default:
+                                        window.console && console.log('Skipping GTM', i);
+                                        break;
+                                }
+                            }
+
+                        }
+                    }
+                    loadTagManagers();
+                })();
+            </script>
+            <link rel='stylesheet' href='https://www.sofitel-dubai-theobelisk.com/wp-content/plugins/accor-admin-customizations/css/breadcrumb/sofitel-template.css' type='text/css' media='all'/><script type='text/javascript' src='https://www.sofitel-dubai-theobelisk.com/wp-content/plugins/dedge-popup/assets/tobii.min.js?-alpha#defer'></script>
+<script type='text/javascript' src='https://www.sofitel-dubai-theobelisk.com/wp-content/plugins/dedge-popup/assets/run.min.js?#defer'></script>
+<script type='text/javascript' src='https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/js/jquery.min.js?'></script>
+<script type='text/javascript' src='https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/js/jquery-ui.min.js?#defer'></script>
+<script type='text/javascript' src='https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/js/jquery.ui.datepicker.min.js?#defer'></script><script type='text/javascript' src='https://www.sofitel-dubai-theobelisk.com/wp-content/plugins/accor-booking/js/booking.min.js?#defer'></script>
+<script type='text/javascript' src='https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/js/jquery.cycle2.min.js?#defer'></script>
+<script type='text/javascript' src='https://cdn.jsdelivr.net/npm/webfontloader@1.6.26/webfontloader.min.js?#defer'></script>
+<script type='text/javascript' src='https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/js/jquery.fancybox.pack.js?#defer'></script>
+<script type='text/javascript' src='https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/js/jquery.resizeCenter.js?#defer'></script>
+<script type='text/javascript' src='https://www.sofitel-dubai-theobelisk.com/wp-content/themes/sofitel-template/js/i18n/jquery.ui.datepicker-en.js?#defer'></script>
+<script type='text/javascript' src='https://www.sofitel-dubai-theobelisk.com/wp-content/themes/Sofitel-dubai-wafi/js/custom.js#defer'></script>
+        <!-- DEdge Macaron plugin output -->
+        <script no-loader type='text/javascript'>
+            __deCookieToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzY29wZXMiOiJ3d3cuc29maXRlbC1kdWJhaS10aGVvYmVsaXNrLmNvbSIsImlhdCI6MTYyMTM0NzEzNSwianRpIjoiNzljOGZhYjUtYzk2NS00M2U1LTliNWQtMDdkMGFhYjQwYTA2In0.Kn451UfxnUPd8nRFPPdCn9oe4qlTwMDjBdS5yg3bXz0";
+            __deCookiesCustom = [];
+            __deCookiesStrings = {};
+            __deCookiesConfig = {"consent_mode_v2":false,"tpl":"popin","show_refuse_button":true,"show_close_button":false,"alwaysInjectBanner":false,"dny_ac_dft":false,"privacy_policy":"https:\/\/www.sofitel-dubai-theobelisk.com\/cookie-policy-preferences\/","byCountryConfig":[{"countries":["EU","AD","AL","AT","BA","BE","BG","BY","CH","CS","CZ","DE","DK","EE","ES","FI","FO","FR","FX","GB","GI","GR","HR","HU","IE","IS","IT","LI","LT","LU","LV","MC","MD","MK","MT","NL","NO","PL","PT","RO","SE","SI","SJ","SK","SM","UA","VA"],"tpl":"popin","show_refuse_button":true,"implicitConsent":false,"checkedCats":["needed","prefs"],"inputDisabledCats":["needed"]},{"countries":["US","CA","AS","GU","MP","PR","VI"],"tpl":"minimal","implicitConsent":true,"show_refuse_button":true,"checkedCats":["needed","prefs","stats","ads","unknown"],"inputDisabledCats":["needed","prefs"]},{"countries":["OTHER"],"tpl":"popin","implicitConsent":false,"checkedCats":["needed","prefs","stats","ads","unknown"],"inputDisabledCats":["needed","prefs"]}]};
+            __deCookiesScriptUrl = "https:\/\/macaron-assets.d-edge-webstudio.com\/decookie.min.js?ver=1720687035";
+            !function(a,o,n){function t(e){window.dataLayer=window.dataLayer||[],window.console&&console.log("Pushing to DL",e),dataLayer.push(e)}var e,i,d,r,s,c,l;i=function(){window[a]=function(t){if(void 0!==t&&void 0!==t.cookies&&null!==t){var e=window.__deCookiesCustom||[];if(0<e.length){for(var o=0;o<e.length;o++){var n=function(e,o){for(var n=0;n<t.cookies.length;n++)if(t.cookies[n].name===e&&t.cookies[n].domain===o)return t.cookies[n];return!1}(e[o].name,e[o].domain);!1===n?t.cookies.push(e[o]):"undefined"!=typeof jQuery&&jQuery.extend(!0,n,e[o])}window.console&&console.log&&console.log("MACARON Final list of cookies",t.cookies)}}else window.console&&console.log(a," Cookie data is null. failing gracefully")},window.__deCookieMustacheDataFilter=function(e){"function"==typeof dedge_macaron_override_mustache_data&&dedge_macaron_override_mustache_data(e)},jQuery(document).on("__macaron_loaded",function(){var e;"undefined"!=typeof dataLayer&&(window.__deCookieClasses=__deCookies.consentGivenOn,t({event:"macaronLoaded"}),e=__deCookiesConfig.tpl||"minimal",t({macaronTemplate:e}))}),jQuery(document).on("__macaron_deps_loaded",function(){var e="undefined"!=typeof __deCookiesStrings?__deCookiesStrings:{};"undefined"!=typeof __deCookieI18n&&(__deCookieI18n=jQuery.extend(!0,__deCookieI18n,e))}),jQuery(document).on("_deCookiesConsentGiven",function(e){var o=Array.prototype.slice.call(arguments,1);"undefined"!=typeof dataLayer&&(window.__deCookieClasses=o,t({event:"macaronConsentGiven",macaronConsentClasses:o}))}),dedge_macaron_on_consent("any",function(n){var e=__deCookiesConfig.tpl||"minimal";t({macaronTemplate:e}),t({event:"macaronConsent",macaronCategories:n}),document.dispatchEvent(new CustomEvent("macaronConsentVanilla",{detail:{consent:n}})),jQuery(document).trigger("macaronConsent",{consent:n}),jQuery.each(n,function(e,o){t({event:"macaronConsent_"+o,macaronCategories:n}),document.dispatchEvent(new CustomEvent("macaronConsentVanilla_"+o,{detail:{consent:n}})),jQuery(document).trigger("macaronConsent_"+o,{consent:n})})});var e=document.createElement("script");e.setAttribute("async",!0),e.setAttribute("data-config",JSON.stringify(n)),e.type="text/javascript",e.id="de-macaron-script",e.src=o,((document.getElementsByTagName("head")||[null])[0]||document.getElementsByTagName("script")[0].parentNode).appendChild(e)},void 0!==(e="jQuery")&&void 0!==i&&(e.constructor!==Array&&(e=[e]),void 0===d&&(d=100),r="$_onAvailableIntervals",s="$_onAvailableCallbacks",window[r]=window[r]||[],window[s]=window[s]||[],window[s].push(i),i=window[s].length-1,window[r].push(setInterval((c=i,l=e,function(){for(var e=!0,o=0;o<l.length;o++)e=e&&function(e){e=e.split(".");for(var o=window[e.shift()];o&&e.length;)o=o[e.shift()];return void 0!==o}(l[o]);e&&(clearInterval(window[r][c]),void 0!==window[s][c]&&window[s][c]())}),d)))}("__deCookieResponseFilter",__deCookiesScriptUrl,__deCookiesConfig);        </script>
+        <style id="macaron-css-variables" type="text/css">body #macaron_cookie_box {--macaron-banner-bg: #FFFFFF; --macaron-maincta-bg: #008000; --macaron-maincta-text: #FFFFFF; --macaron-maincta-h-bg: #666666; --macaron-maincta-h-text: #FFFFFF; --macaron-choosecta-bg: #FFFFFF; --macaron-choosecta-text: #000000; --macaron-choosecta-h-bg: #FFFFFF; --macaron-choosecta-h-text: #000000; --macaron-othercta-bg: #000000; --macaron-othercta-text: #FFFFFF; --macaron-othercta-h-bg: #666666; --macaron-othercta-h-text: #FFFFFF; --macaron-cookielist-border: #000000; --macaron-text-color: #000000; --macaron-cookie-th-bg: #EEEEEE; --macaron-cookie-tr-border: #DDDDDD; --macaron-onoff-switch: #FFFFFF; --macaron-onoff-off-bg: #CCCCCC; --macaron-onoff-off-border: #CCCCCC; --macaron-onoff-on-bg: #008000; --macaron-onoff-on-border: #008000; --macaron-popin-underlay-bg: #FFFFFF; --macaron-onoff-radius-out: 24px; --macaron-onoff-radius-in: 16px; --macaron-onoff-dis-opacity: 0.3; --macaron-cta-dis-opacity: 0.3; --macaron-popin-underlay-opacity: 0.5; --macaron-cta-radius: 0px; --macaron-box-zindex: 9999999999999999999999999999;} </style><script>
+	/* XITI TRACKING REMOVED DEC 2017 */
+	xiti_tracking = function() {
+		return true;
+	}
+</script><script>
+			var _jquery_inte = setInterval(function() {
+				if(typeof(jQuery) !== "undefined") {
+					clearInterval(_jquery_inte);
+					jQuery(document).ready(function($) {
+						setTimeout(function() {$("html, body").css({"opacity":1,"visibility":"visible"});},150);
+					});
+				}
+			}, 50);
+		</script>
+		<noscript><style type="text/css">body { opacity:1; }</style></noscript></body>
+</html>
